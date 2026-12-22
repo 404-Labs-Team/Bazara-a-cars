@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101010">
+  <title>تسجيل الدخول | اسم المتجر</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../CSS/styles.css">
+  <link rel="stylesheet" href="../CSS/auth-common.css">
+  <link rel="stylesheet" href="../CSS/login.css">
+  <script src="../JavaScript/auth.js" defer></script>
+</head>
+<body class="auth-page" data-page="login">
+  <header class="auth-header container">
+    <a class="brand" href="../index.html"><span class="brand-symbol">A</span><span class="brand-copy"><strong data-ar="اسم المتجر" data-en="AutoParts Pro">اسم المتجر</strong><small>AUTOMOTIVE / PERFORMANCE</small></span></a>
+    <button class="language-toggle" type="button" aria-label="Switch language"><span class="language-dot"></span><span class="auth-language-label">EN</span></button>
+  </header>
+  <main class="auth-layout container">
+    <section class="auth-visual">
+      <a class="brand" href="../index.html"><span class="brand-symbol">A</span><span class="brand-copy"><strong data-ar="اسم المتجر" data-en="AutoParts Pro">اسم المتجر</strong><small>AUTOMOTIVE / PERFORMANCE</small></span></a>
+      <div class="auth-visual-copy">
+        <span class="section-kicker"><i></i><span data-ar="أداؤك يبدأ من هنا" data-en="YOUR BUILD STARTS HERE">أداؤك يبدأ من هنا</span></span>
+        <h1 data-ar="قطع غيار وأداء تثق به لكل طريق" data-en="Parts and performance you can trust on every road">قطع غيار وأداء تثق به لكل طريق</h1>
+        <p data-ar="اختيارات مدروسة، جودة موثوقة، وأداء يليق بسيارتك." data-en="Curated upgrades, dependable quality, and performance that fits your drive.">اختيارات مدروسة، جودة موثوقة، وأداء يليق بسيارتك.</p>
+        <div class="auth-stats"><span>01 <small>PERFORMANCE</small></span><i></i><span>02 <small>PRECISION</small></span><i></i><span>03 <small>YOUR DRIVE</small></span></div>
+      </div>
+    </section>
+    <section class="auth-panel">
+      <a class="back-link" href="../index.html"><span>←</span><span data-ar="العودة للمتجر" data-en="Back to store">العودة للمتجر</span></a>
+      <div class="auth-form-wrap">
+        <span class="section-kicker"><i></i> AUTOPARTS PRO</span>
+        <h2 data-ar="مرحباً بعودتك" data-en="Welcome back">مرحباً بعودتك</h2>
+        <p class="auth-lead" data-ar="سجّل دخولك لمتابعة قطعك المفضلة." data-en="Sign in to keep track of your favorite parts.">سجّل دخولك لمتابعة قطعك المفضلة.</p>
+        <form class="auth-form" id="auth-form">
+          <label class="form-field"><span data-ar="البريد الإلكتروني" data-en="Email address">البريد الإلكتروني</span><input type="email" name="email" autocomplete="email" placeholder="name@email.com" required></label>
+          <label class="form-field"><span data-ar="كلمة المرور" data-en="Password">كلمة المرور</span><span class="password-control"><input id="password" type="password" name="password" autocomplete="current-password" minlength="8" placeholder="••••••••" required><button class="password-toggle" type="button" data-target="password" aria-label="Show password"><span>◉</span></button></span></label>
+          <label class="remember-option"><input type="checkbox" name="remember"><span data-ar="تذكرني" data-en="Remember me">تذكرني</span></label>
+          <button class="button button-red auth-submit" type="submit"><span data-ar="تسجيل الدخول" data-en="Sign in">تسجيل الدخول</span><span>←</span></button>
+          <p class="auth-feedback" id="auth-feedback" role="status"></p>
+          <p class="demo-note" data-ar="واجهة تجريبية فقط — لا يتم تسجيل دخول فعلي." data-en="Demo interface only — no actual sign-in takes place.">واجهة تجريبية فقط — لا يتم تسجيل دخول فعلي.</p>
+        </form>
+        <div class="auth-switch"><span data-ar="ما عندك حساب؟" data-en="New to AutoParts Pro?">ما عندك حساب؟</span><a href="signup.html" data-ar="إنشاء حساب" data-en="Create account">إنشاء حساب</a></div>
+      </div>
+      <div class="auth-footer"><span>© <span class="current-year"></span> AUTOPARTS PRO</span><span data-ar="مصمم لعشاق السيارات" data-en="BUILT FOR THE DRIVE">مصمم لعشاق السيارات</span></div>
+    </section>
+  </main>
+</body>
+</html>

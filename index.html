@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="قطع غيار وأداء تثق به لكل طريق.">
+  <title>اسم المتجر | قطع غيار السيارات</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="CSS/styles.css">
+  <script src="JavaScript/parts.js" defer></script>
+  <script src="JavaScript/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="brand" href="index.html" aria-label="AutoParts Pro home">
+        <span class="brand-symbol">A</span>
+        <span class="brand-copy"><strong data-ar="اسم المتجر" data-en="AutoParts Pro">اسم المتجر</strong><small>AUTOMOTIVE / PERFORMANCE</small></span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="#categories" data-ar="الفئات" data-en="Categories">الفئات</a>
+        <a href="#brands" data-ar="الشركات" data-en="Manufacturers">الشركات</a>
+        <a href="#featured" data-ar="القطع" data-en="Parts">القطع</a>
+      </nav>
+      <div class="header-actions">
+        <button class="language-toggle" type="button" aria-label="Switch language"><span class="language-dot"></span><span id="language-label">EN</span></button>
+        <a class="account-link" href="pages/login.html" aria-label="Account"><span class="account-icon">↗</span><span data-ar="حسابي" data-en="Account">حسابي</span></a>
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-photo"></div>
+      <div class="container hero-content">
+        <div class="eyebrow"><span class="red-dot"></span><span data-ar="كتالوج قطع الأداء" data-en="PERFORMANCE PARTS / 2026">كتالوج قطع الأداء</span></div>
+        <h1 data-ar="قطع غيار وأداء تثق به لكل طريق" data-en="Parts and performance you can trust on every road">قطع غيار وأداء تثق به لكل طريق</h1>
+        <p data-ar="اختيارات مدروسة، جودة موثوقة، وأداء يليق بسيارتك. اعثر على القطعة المناسبة وانطلق بثقة." data-en="Curated upgrades, dependable quality, and performance that fits your drive. Find the right part and drive with confidence.">اختيارات مدروسة، جودة موثوقة، وأداء يليق بسيارتك. اعثر على القطعة المناسبة وانطلق بثقة.</p>
+        <div class="hero-actions">
+          <a class="button button-red" href="#featured"><span data-ar="استكشف القطع" data-en="Explore parts">استكشف القطع</span><span class="button-arrow">←</span></a>
+          <a class="button button-outline" href="#categories"><span data-ar="تصفّح الفئات" data-en="Browse categories">تصفّح الفئات</span></a>
+        </div>
+        <div class="hero-footnote"><span>01 — 05</span><i></i><span data-ar="أداء يبدأ من التفاصيل" data-en="BUILT FOR THE DRIVE">أداء يبدأ من التفاصيل</span></div>
+      </div>
+      <span class="hero-side-label">ROAD / TRACK / EVERYDAY</span>
+    </section>
+
+    <section class="trust-bar container" aria-label="Store benefits">
+      <div class="trust-item"><span class="trust-icon">✓</span><div><strong data-ar="جودة موثوقة" data-en="Trusted quality">جودة موثوقة</strong><small data-ar="اختيارات مختبرة بعناية" data-en="Carefully selected parts">اختيارات مختبرة بعناية</small></div></div>
+      <div class="trust-item"><span class="trust-icon">↗</span><div><strong data-ar="توصيل سريع" data-en="Fast delivery">توصيل سريع</strong><small data-ar="لجميع مناطق المملكة" data-en="Across Saudi Arabia">لجميع مناطق المملكة</small></div></div>
+      <div class="trust-item"><span class="trust-icon">◎</span><div><strong data-ar="دعم متخصص" data-en="Expert support">دعم متخصص</strong><small data-ar="نساعدك تختار الصح" data-en="Here to help you choose">نساعدك تختار الصح</small></div></div>
+      <div class="trust-count"><strong>15<span>+</span></strong><small data-ar="قطعة مختارة" data-en="CURATED PARTS">قطعة مختارة</small></div>
+    </section>
+
+    <section class="section section-categories" id="categories">
+      <div class="container">
+        <div class="section-heading">
+          <div><span class="section-kicker">01 / DISCOVER</span><h2 data-ar="تصفّح حسب الفئة" data-en="Browse by category">تصفّح حسب الفئة</h2><p data-ar="كل ترقية تبدأ بالقطعة المناسبة." data-en="Every upgrade starts with the right part.">كل ترقية تبدأ بالقطعة المناسبة.</p></div>
+          <a class="text-link" href="#featured"><span data-ar="كل القطع" data-en="All parts">كل القطع</span><span>←</span></a>
+        </div>
+        <div class="category-grid" id="category-grid"></div>
+      </div>
+    </section>
+
+    <section class="manufacturer-section" id="brands">
+      <div class="container manufacturer-inner">
+        <div class="manufacturer-copy"><span class="section-kicker">02 / YOUR VEHICLE</span><h2 data-ar="تصفّح حسب الشركة" data-en="Browse by manufacturer">تصفّح حسب الشركة</h2><p data-ar="قطع متوافقة مع سيارتك، بدون تخمين." data-en="Find the right fit for your car, without the guesswork.">قطع متوافقة مع سيارتك، بدون تخمين.</p></div>
+        <div class="manufacturer-list" id="manufacturer-list" role="group" aria-label="Filter by manufacturer"></div>
+      </div>
+    </section>
+
+    <section class="section featured-section" id="featured">
+      <div class="container">
+        <div class="section-heading featured-heading">
+          <div><span class="section-kicker">03 / THE SELECTION</span><h2 data-ar="قطع مختارة" data-en="Featured parts">قطع مختارة</h2><p data-ar="قطع موثوقة لعشاق القيادة والتفاصيل." data-en="Trusted upgrades for drivers who care about the details.">قطع موثوقة لعشاق القيادة والتفاصيل.</p></div>
+          <label class="search-box"><span class="search-icon" aria-hidden="true">⌕</span><input id="part-search" type="search" placeholder="ابحث عن قطعة أو فئة أو شركة..." aria-label="Search parts"></label>
+        </div>
+        <div class="filter-row">
+          <div class="category-filters" id="category-filters" role="group" aria-label="Filter by category"></div>
+          <button class="clear-filters" id="clear-filters" type="button" hidden data-ar="مسح الفلاتر ×" data-en="Clear filters ×">مسح الفلاتر ×</button>
+        </div>
+        <div class="results-line"><span id="results-count"></span><span id="active-manufacturer"></span></div>
+        <div class="product-grid" id="product-grid" aria-live="polite"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <span class="empty-search">⌕</span>
+          <h3 data-ar="لم نجد قطع تطابق بحثك" data-en="No parts match your search">لم نجد قطع تطابق بحثك</h3>
+          <p data-ar="جرّب تغيير الفئة أو الشركة أو عبارة البحث." data-en="Try changing the category, manufacturer, or search term.">جرّب تغيير الفئة أو الشركة أو عبارة البحث.</p>
+          <button class="button button-dark" id="empty-reset" type="button" data-ar="عرض كل القطع" data-en="Show all parts">عرض كل القطع</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter-section">
+      <div class="container newsletter-inner">
+        <div class="newsletter-mark">A</div>
+        <div class="newsletter-copy"><span class="section-kicker">NOTES FROM THE GARAGE</span><h2 data-ar="خلك قريب من خط البداية" data-en="Stay close to the starting line">خلك قريب من خط البداية</h2><p data-ar="اكتشف آخر القطع والعروض المختارة أولاً." data-en="Get the latest parts and hand-picked offers first.">اكتشف آخر القطع والعروض المختارة أولاً.</p></div>
+        <form class="newsletter-form" id="newsletter-form">
+          <label class="visually-hidden" for="newsletter-email" data-ar="بريدك الإلكتروني" data-en="Your email address">بريدك الإلكتروني</label>
+          <input id="newsletter-email" type="email" placeholder="بريدك الإلكتروني" required>
+          <button class="button button-red" type="submit"><span data-ar="سجّلني" data-en="Sign me up">سجّلني</span><span>←</span></button>
+          <span class="newsletter-feedback" id="newsletter-feedback" role="status"></span>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand"><a class="brand" href="index.html"><span class="brand-symbol">A</span><span class="brand-copy"><strong data-ar="اسم المتجر" data-en="AutoParts Pro">اسم المتجر</strong><small>AUTOMOTIVE / PERFORMANCE</small></span></a><p data-ar="قطع أصلية. أداء بلا تنازل." data-en="Genuine parts. No compromises.">قطع أصلية. أداء بلا تنازل.</p></div>
+      <div class="footer-links"><h3 data-ar="روابط سريعة" data-en="Quick links">روابط سريعة</h3><a href="#categories" data-ar="الفئات" data-en="Categories">الفئات</a><a href="#brands" data-ar="الشركات" data-en="Manufacturers">الشركات</a><a href="#featured" data-ar="القطع" data-en="Parts">القطع</a></div>
+      <div class="footer-contact"><h3 data-ar="تواصل معنا" data-en="Contact">تواصل معنا</h3><a href="mailto:hello@autopartspro.example">hello@autopartspro.example</a><span data-ar="الرياض، المملكة العربية السعودية" data-en="Riyadh, Saudi Arabia">الرياض، المملكة العربية السعودية</span></div>
+      <div class="footer-stamp">BUILT<br><b>FOR</b><br>THE DRIVE<span>®</span></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> AUTOPARTS PRO. <span data-ar="جميع الحقوق محفوظة." data-en="ALL RIGHTS RESERVED.">جميع الحقوق محفوظة.</span></span><span>MADE FOR THE LONG WAY HOME.</span></div>
+  </footer>
+
+  <dialog class="part-dialog" id="part-dialog" aria-labelledby="dialog-title">
+    <button class="dialog-close" id="dialog-close" type="button" aria-label="Close">×</button>
+    <img id="dialog-image" src="" alt="">
+    <div class="dialog-content"><span class="section-kicker" id="dialog-category"></span><h2 id="dialog-title"></h2><p id="dialog-description"></p><div class="dialog-details"><span id="dialog-brands"></span><strong id="dialog-price"></strong></div><p class="dialog-note" data-ar="هذه معاينة للكتالوج التجريبي — الشراء غير متاح حالياً." data-en="Catalog preview only — checkout is not available in this demo.">هذه معاينة للكتالوج التجريبي — الشراء غير متاح حالياً.</p></div>
+  </dialog>
+</body>
+</html>

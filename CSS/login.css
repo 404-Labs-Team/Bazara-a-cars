@@ -1,0 +1,19 @@
+.auth-page[data-page="login"] .auth-form {
+  gap: 13px;
+}
+
+.auth-page[data-page="login"] .remember-option {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #777;
+  font-size: 9px;
+  cursor: pointer;
+}
+
+.auth-page[data-page="login"] .remember-option input {
+  width: 13px;
+  height: 13px;
+  margin: 0;
+  accent-color: var(--red);
+}
