@@ -1,107 +1,101 @@
-window.AUTO_PARTS_CATEGORIES = [
-  { id: "performance", icon: "↗", ar: "الأداء والمحرك", en: "Performance", detailAr: "توربو · عادم · تبريد", detailEn: "Turbo · Exhaust · Cooling" },
-  { id: "electronics", icon: "⌁", ar: "الكمبيوتر والكهرباء", en: "ECU & Electronics", detailAr: "ECU · حساسات · إشعال", detailEn: "ECU · Sensors · Ignition" },
-  { id: "exterior", icon: "◇", ar: "الهيكل والخارجية", en: "Body & Exterior", detailAr: "إضاءة · أغطية · مرايا", detailEn: "Lighting · Hoods · Mirrors" },
-  { id: "suspension", icon: "⌖", ar: "التعليق والمكابح", en: "Suspension & Brakes", detailAr: "مساعدات · أقراص · بطانات", detailEn: "Coilovers · Rotors · Pads" },
-  { id: "drivetrain", icon: "⚙", ar: "نقل الحركة", en: "Drivetrain", detailAr: "كلتش · ناقل · دفرنس", detailEn: "Clutch · Gearbox · Diff" }
-];
+(function () {
+  "use strict";
 
-window.AUTO_PARTS_MANUFACTURERS = ["Toyota", "Nissan", "Hyundai", "Mitsubishi", "Mercedes", "BMW"];
-
-window.AUTO_PARTS = [
-  {
-    id: 1, category: "performance", manufacturers: ["Toyota", "Nissan"], price: 2850,
-    name: { ar: "شاحن توربيني Stage 2", en: "Stage 2 Turbocharger" },
-    description: { ar: "استجابة أسرع وضغط أعلى لأداء لا يهدأ.", en: "Quicker spool and higher boost for a more responsive setup." },
-    image: "images/turbocharger.jpg",
-    badge: { ar: "الأكثر طلباً", en: "Bestseller" }
-  },
-  {
-    id: 2, category: "performance", manufacturers: ["BMW", "Mercedes"], price: 1760,
-    name: { ar: "نظام عادم رياضي", en: "Performance Exhaust System" },
-    description: { ar: "صوت أعمق وتدفق محسّن من الفولاذ المقاوم للصدأ.", en: "A deeper note and improved flow in durable stainless steel." },
-    image: "images/BMW M3 GTR engine.jpg"
-  },
-  {
-    id: 3, category: "performance", manufacturers: ["Hyundai", "Mitsubishi"], price: 420,
-    name: { ar: "فلتر هواء عالي التدفق", en: "High-Flow Air Intake" },
-    description: { ar: "تنفّس أفضل للمحرك مع تركيب مباشر وسهل.", en: "More engine breathing with a simple direct-fit installation." },
-    image: "images/hero-car.jpg"
-  },
-  {
-    id: 4, category: "electronics", manufacturers: ["Toyota", "Nissan", "Mitsubishi"], price: 2140,
-    name: { ar: "وحدة تحكم ECU قابلة للبرمجة", en: "Programmable ECU Module" },
-    description: { ar: "تحكم دقيق بإعدادات المحرك وخرائط الأداء.", en: "Fine control over engine settings and performance maps." },
-    image: "images/ecu-module.jpg",
-    badge: { ar: "إصدار جديد", en: "New arrival" }
-  },
-  {
-    id: 5, category: "electronics", manufacturers: ["Hyundai", "Toyota"], price: 315,
-    name: { ar: "حساس أكسجين دقيق", en: "Precision O₂ Sensor" },
-    description: { ar: "قراءات دقيقة لاستهلاك وقود أكثر كفاءة.", en: "Accurate readings for a more efficient fuel mixture." },
-    image: "images/turbocharger.jpg"
-  },
-  {
-    id: 6, category: "electronics", manufacturers: ["BMW", "Mercedes"], price: 680,
-    name: { ar: "طقم إشعال Performance", en: "Performance Ignition Kit" },
-    description: { ar: "شرارة ثابتة وتشغيل موثوق في كل الظروف.", en: "Consistent spark and reliable starts in every condition." },
-    image: "images/BMW M3 GTR engine.jpg"
-  },
-  {
-    id: 7, category: "exterior", manufacturers: ["Nissan", "Mitsubishi"], price: 1980,
-    name: { ar: "غطاء محرك رياضي", en: "Sport Hood" },
-    description: { ar: "تصميم انسيابي بلمسة جريئة ووزن أخف.", en: "A sharper profile with a lightweight, aerodynamic design." },
-    image: "images/sport-hood.jpg"
-  },
-  {
-    id: 8, category: "exterior", manufacturers: ["Toyota", "Hyundai"], price: 940,
-    name: { ar: "مصابيح LED أمامية", en: "LED Headlight Pair" },
-    description: { ar: "إضاءة واضحة ورؤية أفضل بتصميم عصري.", en: "Clearer visibility and a contemporary lighting signature." },
-    image: "images/led-headlights.jpg",
-    badge: { ar: "تركيب سهل", en: "Easy fit" }
-  },
-  {
-    id: 9, category: "exterior", manufacturers: ["BMW", "Mercedes"], price: 560,
-    name: { ar: "مرايا جانبية انسيابية", en: "Aerodynamic Side Mirrors" },
-    description: { ar: "ملاءمة دقيقة ورؤية واسعة بتصميم رياضي.", en: "Precise fit and a wide view in a motorsport-inspired shape." },
-    image: "images/side-mirrors.jpg"
-  },
-  {
-    id: 10, category: "suspension", manufacturers: ["Nissan", "Toyota"], price: 3260,
-    name: { ar: "مساعدات Coilover قابلة للتعديل", en: "Adjustable Coilover Kit" },
-    description: { ar: "تحكم بارتفاع السيارة وثبات محسّن للمنعطفات.", en: "Dial in ride height and sharpen cornering stability." },
-    image: "images/brake-components.jpg",
-    badge: { ar: "اختيار المحترفين", en: "Pro pick" }
-  },
-  {
-    id: 11, category: "suspension", manufacturers: ["Mercedes", "BMW"], price: 1120,
-    name: { ar: "أقراص مكابح مثقبة", en: "Drilled Brake Rotors" },
-    description: { ar: "تبريد أفضل وأداء كبح ثابت تحت الضغط.", en: "Improved cooling and dependable stopping under pressure." },
-    image: "images/brake-components.jpg"
-  },
-  {
-    id: 12, category: "suspension", manufacturers: ["Hyundai", "Mitsubishi"], price: 390,
-    name: { ar: "بطانات مكابح سيراميك", en: "Ceramic Brake Pads" },
-    description: { ar: "كبح هادئ وغبار أقل للقيادة اليومية.", en: "Quiet braking with less dust for everyday driving." },
-    image: "images/performance-ignition.jpg"
-  },
-  {
-    id: 13, category: "drivetrain", manufacturers: ["Nissan", "Mitsubishi"], price: 1590,
-    name: { ar: "طقم كلتش مقوّى", en: "Heavy-Duty Clutch Kit" },
-    description: { ar: "نقل عزم موثوق للمحركات المعدّلة.", en: "Confident torque transfer for tuned engines." },
-    image: "images/clutch-kit.jpg"
-  },
-  {
-    id: 14, category: "drivetrain", manufacturers: ["BMW", "Toyota"], price: 2480,
-    name: { ar: "دفرنس محدود الانزلاق", en: "Limited-Slip Differential" },
-    description: { ar: "تماسك محسّن وتوزيع متوازن للقوة.", en: "Better traction with balanced power delivery." },
-    image: "images/BMW M3 GTR.jpg",
-    badge: { ar: "أداء متقدم", en: "Track ready" }
-  },
-  {
-    id: 15, category: "drivetrain", manufacturers: ["Hyundai", "Mercedes"], price: 740,
-    name: { ar: "مبرد ناقل حركة", en: "Transmission Cooler" },
-    description: { ar: "يحافظ على درجات حرارة التشغيل تحت السيطرة.", en: "Keeps operating temperatures in check on long drives." },
-    image: "images/transmission-cooler.jpg"
+  const store = window.Storefront;
+  const manufacturers = [...new Set(store.parts.flatMap((part) => part.manufacturers))].sort();
+  const grades = ["1", "2", "3"];
+  const partTypes = ["OEM", "Commercial"];
+  const partTypeBySlug = Object.fromEntries(partTypes.map((partType) => [partType.toLowerCase(), partType]));
+  const gradeBySlug = Object.fromEntries(grades.map((grade) => [grade, grade]));
+  const searchParams = new URLSearchParams(location.search);
+  const filters = {
+    type: searchParams.get("type") || "",
+    brand: "",
+    qualityType: partTypeBySlug[(searchParams.get("qualityType") || "").toLowerCase()] || "",
+    grade: gradeBySlug[(searchParams.get("grade") || "").toLowerCase()] || "",
+    query: searchParams.get("search") || ""
+  };
+  function clearIncompatibleGrade() {
+    const incompatible = (filters.qualityType === "OEM" && filters.grade && filters.grade !== "1") ||
+      (filters.qualityType === "Commercial" && filters.grade === "1");
+    if (incompatible) filters.grade = "";
+    return incompatible;
   }
-];
+  if (clearIncompatibleGrade()) {
+    const params = new URLSearchParams(location.search);
+    params.delete("grade");
+    history.replaceState({}, "", `${location.pathname}${params.toString() ? `?${params}` : ""}`);
+  }
+  const target = document.querySelector("#page-content");
+
+  function render() {
+    const categoryName = (category) => category[store.language];
+    const availableGrades = filters.qualityType === "OEM" ? ["1"] :
+      filters.qualityType === "Commercial" ? ["2", "3"] : grades;
+    const matches = store.parts.filter((part) => {
+      const category = store.categories.find((entry) => entry.id === part.category);
+      const searchable = [
+        ...Object.values(part.name), ...Object.values(part.description), part.partNumber,
+        part.category, category.ar, category.en, ...part.manufacturers
+      ].join(" ").toLowerCase();
+      return (!filters.type || part.category === filters.type) &&
+        (!filters.brand || part.manufacturers.includes(filters.brand)) &&
+        (!filters.qualityType || part.partType === filters.qualityType) &&
+        (!filters.grade || String(part.grade) === filters.grade) &&
+        (!filters.query || searchable.includes(filters.query.toLowerCase()));
+    }).sort((a, b) => store.categories.findIndex((entry) => entry.id === a.category) - store.categories.findIndex((entry) => entry.id === b.category));
+    const groups = store.categories.filter((category) => matches.some((part) => part.category === category.id));
+    const content = matches.length
+      ? groups.map((category) => `<section class="catalog-group"><div class="catalog-group-heading"><h2>${store.escapeHtml(categoryName(category))}</h2><span>${matches.filter((part) => part.category === category.id).length} ${store.escapeHtml(store.t("partCount"))}</span></div><div class="product-grid">${matches.filter((part) => part.category === category.id).map(store.partCard).join("")}</div></section>`).join("")
+      : `<div class="empty-state"><span class="empty-search">⌕</span><h3>${store.escapeHtml(store.t("emptyResults"))}</h3><button class="button button-dark" type="button" data-clear-filters>${store.escapeHtml(store.t("clear"))}</button></div>`;
+
+    target.innerHTML = `<div class="page-heading"><div><span class="section-kicker">PARTS / CATALOG</span><h1>${store.escapeHtml(store.t("parts"))}</h1><p>${matches.length} ${store.escapeHtml(store.t("results"))}</p></div><label class="catalog-search search-box"><span class="search-icon">⌕</span><input data-filter="query" type="search" value="${store.escapeHtml(filters.query)}" placeholder="${store.escapeHtml(store.t("search"))}"></label></div>
+      <div class="catalog-layout"><aside class="filter-sidebar"><div class="filter-title"><h2>${store.escapeHtml(store.t("filter"))}</h2><button class="text-button" type="button" data-clear-filters>${store.escapeHtml(store.t("clear"))}</button></div>
+        <label class="filter-field"><span>${store.escapeHtml(store.t("type"))}</span><select data-filter="type"><option value="">${store.escapeHtml(store.t("all"))}</option>${store.categories.map((category) => `<option value="${category.id}" ${filters.type === category.id ? "selected" : ""}>${store.escapeHtml(categoryName(category))}</option>`).join("")}</select></label>
+        <label class="filter-field"><span>${store.escapeHtml(store.t("brand"))}</span><select data-filter="brand"><option value="">${store.escapeHtml(store.t("all"))}</option>${manufacturers.map((brand) => `<option value="${store.escapeHtml(brand)}" ${filters.brand === brand ? "selected" : ""}>${store.escapeHtml(brand)}</option>`).join("")}</select></label>
+        <label class="filter-field"><span>${store.escapeHtml(store.t("qualityType"))}</span><select data-filter="qualityType"><option value="">${store.escapeHtml(store.t("all"))}</option>${partTypes.map((partType) => `<option value="${partType}" ${filters.qualityType === partType ? "selected" : ""}>${store.escapeHtml(store.qualityTypeLabel(partType))}</option>`).join("")}</select></label>
+        <label class="filter-field"><span>${store.escapeHtml(store.t("grade"))}</span><select data-filter="grade"><option value="">${store.escapeHtml(store.t("all"))}</option>${availableGrades.map((grade) => `<option value="${grade}" ${filters.grade === grade ? "selected" : ""}>${store.escapeHtml(store.gradeLabel(Number(grade)))}</option>`).join("")}</select></label>
+      </aside><div class="catalog-results">${content}</div></div>`;
+  }
+
+  function updateFilters() {
+    const queryHadFocus = document.activeElement.matches('input[data-filter="query"]');
+    const query = document.querySelector('[data-filter="query"]');
+    const start = queryHadFocus ? query.selectionStart : null;
+    const end = queryHadFocus ? query.selectionEnd : null;
+    document.querySelectorAll("[data-filter]").forEach((input) => { filters[input.dataset.filter] = input.value; });
+    clearIncompatibleGrade();
+    const params = new URLSearchParams(location.search);
+    if (filters.type) params.set("type", filters.type);
+    else params.delete("type");
+    if (filters.qualityType) params.set("qualityType", filters.qualityType.toLowerCase());
+    else params.delete("qualityType");
+    if (filters.grade) params.set("grade", filters.grade.toLowerCase().replace(/\s+/g, "-"));
+    else params.delete("grade");
+    if (filters.query) params.set("search", filters.query);
+    else params.delete("search");
+    history.replaceState({}, "", `${location.pathname}${params.toString() ? `?${params}` : ""}`);
+    render();
+    if (queryHadFocus) {
+      const nextQuery = document.querySelector('[data-filter="query"]');
+      nextQuery.focus();
+      nextQuery.setSelectionRange(start, end);
+    }
+  }
+
+  document.addEventListener("change", (event) => {
+    if (event.target.matches("select[data-filter]")) updateFilters();
+  });
+  document.addEventListener("input", (event) => {
+    if (event.target.matches('input[data-filter][type="search"]')) updateFilters();
+  });
+  document.addEventListener("click", (event) => {
+    if (!event.target.closest("[data-clear-filters]")) return;
+    Object.keys(filters).forEach((key) => { filters[key] = ""; });
+    history.replaceState({}, "", "/pages/parts.html");
+    render();
+  });
+  document.addEventListener("storefront-language-change", render);
+
+  render();
+})();

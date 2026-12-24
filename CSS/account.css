@@ -1,0 +1,38 @@
+.page-account .account-info {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 22px;
+  border: 1px solid var(--line);
+  background: #fff;
+}
+
+.page-account .account-info-copy h2 {
+  margin: 0;
+  font-size: 15px;
+}
+
+.page-account .account-info-copy p {
+  margin: 4px 0 0;
+  color: #888;
+  font-size: 10px;
+}
+
+.page-account .account-action {
+  margin-inline-start: auto;
+  color: var(--red);
+}
+
+.page-account .account-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+@media (max-width: 500px) {
+  .page-account .account-info {
+    flex-wrap: wrap;
+    padding: 15px;
+  }
+}

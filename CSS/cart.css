@@ -1,0 +1,18 @@
+.page-cart .cart-list {
+  min-width: 0;
+}
+
+.page-cart .summary-card {
+  position: sticky;
+  top: 94px;
+}
+
+.page-cart .cart-line-total {
+  white-space: nowrap;
+}
+
+@media (max-width: 700px) {
+  .page-cart .summary-card {
+    position: static;
+  }
+}

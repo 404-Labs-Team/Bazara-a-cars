@@ -57,6 +57,12 @@
       feedback.className = "auth-feedback error";
       return;
     }
+    const savedProfile = JSON.parse(localStorage.getItem("autoparts-profile") || "{}") || {};
+    const name = isSignup ? String(formData.get("name")).trim() : (typeof savedProfile.name === "string" ? savedProfile.name : "");
+    localStorage.setItem("autoparts-profile", JSON.stringify({
+      name,
+      identifier: String(formData.get("identifier")).trim()
+    }));
     feedback.textContent = language === "ar"
       ? "تم التحقق من البيانات في هذه التجربة."
       : "Your details passed the demo validation.";
